@@ -1,0 +1,7 @@
+{
+  "version": "1.0",
+  "classes": [
+    {"food_id": 1, "class_index": 0, "class_code": "pad_thai", "food_name_th": "ผัดไทย", "food_name_en": "Pad Thai"},
+    {"food_id": 2, "class_index": 1, "class_code": "khao_pad", "food_name_th": "ข้าวผัด", "food_name_en": "Fried Rice"}
+  ]
+}
